@@ -17,14 +17,14 @@
 
     <div class="flex shrink-0 items-center gap-2">
       <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange hidden !px-4 !py-2 sm:inline-flex">आधिकारिक पोर्टल ↗</a>
-      <button id="menu-btn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-300 text-neutral-700 hover:bg-neutral-100 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="मेनू खोलें">
+      <button id="menu-btn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-300 text-neutral-700 hover:bg-neutral-100 xl:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="मेनू खोलें">
         <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 
-  <nav class="hidden border-t border-neutral-100 lg:block" aria-label="मुख्य मेनू">
-    <ul class="container-x flex items-center">
+  <nav class="hidden border-t border-neutral-100 xl:block" aria-label="मुख्य मेनू">
+    <ul class="container-x flex items-center justify-between">
       <li><a href="/" class="nav-link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}">Home</a></li>
       <li><a href="/sahara-refund-login.html" class="nav-link{% if page.url == '/sahara-refund-login.html' %} is-active{% endif %}">Portal Login</a></li>
       <li><a href="/eligibility.html" class="nav-link{% if page.url == '/eligibility.html' %} is-active{% endif %}">Eligibility</a></li>
@@ -34,37 +34,25 @@
       <li><a href="/scam-alert.html" class="nav-link{% if page.url == '/scam-alert.html' %} is-active{% endif %}">Scam Alert</a></li>
       <li><a href="/about.html" class="nav-link{% if page.url == '/about.html' %} is-active{% endif %}">About Us</a></li>
       <li><a href="/contact.html" class="nav-link{% if page.url == '/contact.html' %} is-active{% endif %}">Contact Us</a></li>
-      <li><a href="/privacy-policy.html" class="nav-link{% if page.url == '/privacy-policy.html' %} is-active{% endif %}">Privacy Policy</a></li>
-      <li><a href="/disclaimer.html" class="nav-link{% if page.url == '/disclaimer.html' %} is-active{% endif %}">Disclaimer</a></li>
     </ul>
   </nav>
-<div id="mobile-menu" class="border-t border-neutral-200 bg-white lg:hidden" hidden>
-  <nav class="container-x grid gap-1 py-3" aria-label="मोबाइल मेनू">
-    <a href="/" class="mnav-link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}">Home</a>
-    
-    <a href="/sahara-refund-login.html" class="mnav-link{% if page.url == '/sahara-refund-login.html' %} is-active{% endif %}">Portal Login</a>
 
-    <a href="/eligibility" class="mnav-link{% if page.url == '/eligibility' %} is-active{% endif %}">Eligibility</a>
-
-    <a href="/sahara-refund-status-check.html" class="mnav-link{% if page.url == '/sahara-refund-status-check.html' %} is-active{% endif %}">Check Status</a>
-
-    <a href="/application-process.html" class="mnav-link{% if page.url == '/application-process.html' %} is-active{% endif %}">Application Process</a>
-
-    <a href="/documents.html" class="mnav-link{% if page.url == '/documents.html' %} is-active{% endif %}">Documents</a>
-
-    <a href="/scam-alert.html" class="mnav-link{% if page.url == '/scam-alert.html' %} is-active{% endif %}">Scam Alert</a>
-
-    <a href="/about.html" class="mnav-link{% if page.url == '/about.html' %} is-active{% endif %}">About Us</a>
-
-    <a href="/contact.html" class="mnav-link{% if page.url == '/contact.html' %} is-active{% endif %}">Contact Us</a>
-
-    <a href="/privacy-policy.html" class="mnav-link{% if page.url == '/privacy-policy.html' %} is-active{% endif %}">Privacy Policy</a>
-
-    <a href="/disclaimer.html" class="mnav-link{% if page.url == '/disclaimer.html' %} is-active{% endif %}">Disclaimer</a>
-
-    <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange mt-2">आधिकारिक पोर्टल खोलें ↗</a>
-  </nav>
-</div>
+  <div id="mobile-menu" class="border-t border-neutral-200 bg-white xl:hidden" hidden>
+    <nav class="container-x grid gap-1 py-3" aria-label="मोबाइल मेनू">
+      <a href="/" class="mnav-link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}">Home</a>
+      <a href="/sahara-refund-login.html" class="mnav-link{% if page.url == '/sahara-refund-login.html' %} is-active{% endif %}">Portal Login</a>
+      <a href="/eligibility.html" class="mnav-link{% if page.url == '/eligibility.html' %} is-active{% endif %}">Eligibility</a>
+      <a href="/sahara-refund-status-check.html" class="mnav-link{% if page.url == '/sahara-refund-status-check.html' %} is-active{% endif %}">Check Status</a>
+      <a href="/application-process.html" class="mnav-link{% if page.url == '/application-process.html' %} is-active{% endif %}">Application Process</a>
+      <a href="/documents.html" class="mnav-link{% if page.url == '/documents.html' %} is-active{% endif %}">Documents</a>
+      <a href="/scam-alert.html" class="mnav-link{% if page.url == '/scam-alert.html' %} is-active{% endif %}">Scam Alert</a>
+      <a href="/about.html" class="mnav-link{% if page.url == '/about.html' %} is-active{% endif %}">About Us</a>
+      <a href="/contact.html" class="mnav-link{% if page.url == '/contact.html' %} is-active{% endif %}">Contact Us</a>
+      <a href="/privacy-policy.html" class="mnav-link{% if page.url == '/privacy-policy.html' %} is-active{% endif %}">Privacy Policy</a>
+      <a href="/disclaimer.html" class="mnav-link{% if page.url == '/disclaimer.html' %} is-active{% endif %}">Disclaimer</a>
+      <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange mt-2">आधिकारिक पोर्टल खोलें ↗</a>
+    </nav>
+  </div>
 </header>
 <script>
   (function () {
