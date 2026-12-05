@@ -2,7 +2,7 @@
   if (window.__tgFloat) return;
   window.__tgFloat = true;
 
-  var LINK = "https://t.me/+v4i1Yebyj6MzMGM1";
+  var LINK = "https://t.me/sahararefund";
   var MESSAGE = "📢 <b>रिफंड पाने का मौका ना गवाए</b><br><small>Telegram चैनल जॉइन करें👇</small>";
 
   var css = `
