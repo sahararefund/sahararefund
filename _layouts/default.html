@@ -45,5 +45,86 @@
 
 {% include footer.html %}
 
+<!-- SaharaRefund Telegram Floating Button -->
+<style>
+  .sr-telegram-float {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    z-index: 99999;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 19px;
+    background: #229ED9;
+    color: #fff !important;
+    text-decoration: none !important;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 5px 18px rgba(34, 158, 217, .35);
+    animation: sr-telegram-pulse 2s infinite;
+    transition: transform .2s ease, background .2s ease;
+  }
+
+  .sr-telegram-float:hover {
+    background: #168ac2;
+    color: #fff !important;
+    text-decoration: none !important;
+    transform: translateY(-3px);
+  }
+
+  .sr-telegram-float svg {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    fill: currentColor;
+  }
+
+  @keyframes sr-telegram-pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(34, 158, 217, .55),
+                  0 5px 18px rgba(34, 158, 217, .25);
+    }
+    70% {
+      box-shadow: 0 0 0 11px rgba(34, 158, 217, 0),
+                  0 5px 18px rgba(34, 158, 217, .25);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(34, 158, 217, 0),
+                  0 5px 18px rgba(34, 158, 217, .25);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .sr-telegram-float {
+      right: 12px;
+      bottom: 15px;
+      padding: 11px 15px;
+      font-size: 14px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sr-telegram-float {
+      animation: none;
+    }
+  }
+</style>
+
+<a
+  href="https://t.me/+v4i1Yebyj6MzMGM1"
+  class="sr-telegram-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Join Sahara Refund Telegram Channel"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M22 2.01 2.55 9.51c-1.33.53-1.32 1.27-.24 1.61l4.99 1.56 1.91 5.93c.23.65.12.91.8.91.53 0 .76-.24 1.05-.53l2.42-2.35 5.03 3.72c.93.51 1.6.25 1.83-.86L23.5 3.5c.34-1.36-.52-1.98-1.5-1.49zM8.06 12.33l10.85-6.84c.54-.33 1.04-.15.63.21l-8.96 8.09-.35 3.76-2.17-5.22z"/>
+  </svg>
+  <span>Join Telegram</span>
+</a>
+
 </body>
 </html>
