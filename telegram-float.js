@@ -32,4 +32,30 @@
       '<span id="tg-badge">1</span>' +
     '</a>';
   document.body.appendChild(wrap);
+    var INVITE = "v4i1Yebyj6MzMGM1";
+
+  function openTelegram(e) {
+    e.preventDefault();
+    var ua = navigator.userAgent;
+
+    if (/Android/i.test(ua)) {
+      // Telegram app seedha khulega, na ho to t.me par chala jayega
+      window.location.href =
+        "intent://join?invite=" + INVITE +
+        "#Intent;scheme=tg;package=org.telegram.messenger;" +
+        "S.browser_fallback_url=" + encodeURIComponent(LINK) + ";end";
+    } else if (/iPhone|iPad|iPod/i.test(ua)) {
+      window.location.href = "tg://join?invite=" + INVITE;
+      setTimeout(function () {
+        if (!document.hidden) window.location.href = LINK;
+      }, 1500);
+    } else {
+      window.location.href = LINK;
+    }
+  }
+
+  var links = wrap.querySelectorAll("a");
+  for (var k = 0; k < links.length; k++) {
+    links[k].addEventListener("click", openTelegram);
+  }
 })();
