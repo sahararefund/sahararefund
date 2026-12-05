@@ -3,7 +3,7 @@
   window.__tgFloat = true;
 
   var LINK = "https://t.me/+v4i1Yebyj6MzMGM1";
-  var MESSAGE = "📢 <b>रिफंड पाने का मौका ना गवाए </b> सबसे पहले पाएं!<br><small>👇 Telegram चैनल जॉइन करें · बिल्कुल फ्री</small>";
+  var MESSAGE = "📢 <b>रिफंड पाने का मौका ना गवाए</b><br><small>Telegram चैनल जॉइन करें👇</small>";
 
   var css = `
   #tg-float{position:fixed;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:99999;display:flex;flex-direction:column;align-items:flex-end;gap:12px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;-webkit-tap-highlight-color:transparent}
