@@ -466,12 +466,12 @@ description: "Sahara refund status check करने के 5 स्टेप: 
   try {
     var el = document.getElementById('days-left');
     if (!el) return;
-    var end = new Date(2026, 11, 31, 23, 59, 59);
+    var end = new Date(2027, 11, 31, 23, 59, 59);
     var now = new Date();
     var days = Math.ceil((end - now) / 86400000);
-    if (days > 1) el.textContent = '31 दिसंबर 2026 की समय-सीमा में आज से लगभग ' + days + ' दिन बाक़ी हैं।';
-    else if (days === 1) el.textContent = '31 दिसंबर 2026 की समय-सीमा में आज का दिन बाक़ी है। पोर्टल पर ताज़ा नोटिस ज़रूर देखें।';
-    else el.textContent = '31 दिसंबर 2026 की समय-सीमा निकल चुकी है। सुप्रीम कोर्ट के ताज़ा आदेश और पोर्टल के नोटिस देखें।';
+    if (days > 1) el.textContent = '31 दिसंबर 2027 की समय-सीमा में आज से लगभग ' + days + ' दिन बाक़ी हैं।';
+    else if (days === 1) el.textContent = '31 दिसंबर 2027 की समय-सीमा में आज का दिन बाक़ी है। पोर्टल पर ताज़ा नोटिस ज़रूर देखें।';
+    else el.textContent = '31 दिसंबर 2027 की समय-सीमा निकल चुकी है। सुप्रीम कोर्ट के ताज़ा आदेश और पोर्टल के नोटिस देखें।';
   } catch (e) {}
 })();
 </script>
