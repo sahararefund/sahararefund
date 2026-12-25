@@ -11,7 +11,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 18 November 2026.
+> Last reviewed: 25 December 2026.
 
 ## About This Website
 
@@ -53,7 +53,7 @@ SaharaRefund.in does not accept refund applications, process claims, collect app
 URL: https://sahararefund.in/
 
 Description:
-The main information hub for Sahara Refund 2026. Covers the CRCS-Sahara Refund Portal, latest publicly reported updates, eligibility, refund amounts, application process, official links, documents and fraud prevention.
+The main information hub for Sahara Refund information. Covers the CRCS-Sahara Refund Portal, the December 2026 court and payment updates, eligibility, application process, official links, documents and fraud prevention.
 
 Topics:
 - Sahara Refund 2026
@@ -63,9 +63,30 @@ Topics:
 - Latest Sahara Refund Updates
 - Depositor Information
 
+### Latest Refund Updates
+
+URL: https://sahararefund.in/latest-updates.html
+
+Description:
+A date-stamped update hub covering the reported 17 December 2026 Supreme Court development, the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
+
+Key verified snapshot:
+- PIB publication date: 23 December 2026.
+- Payment statistics are through 16 December 2026.
+- Total disbursed: ₹10,658.98 crore.
+- Depositors paid: 49,38,795.
+- The PIB release does not state a current individual payment cap.
+
+### Editorial Policy
+
+URL: https://sahararefund.in/editorial-policy.html
+
+Description:
+Explains source hierarchy, fact-checking, how dates and statistics are labeled, how corrections are submitted, and the limits of this independent information website.
+
 ### Eligibility Guide
 
-URL: https://sahararefund.in/eligibility
+URL: https://sahararefund.in/eligibility.html
 
 Description:
 Explains who may qualify for a refund under the CRCS-Sahara scheme, the four covered cooperative societies, deposit maturity requirements, relevant deposit dates, Aadhaar-linked mobile requirements and eligibility limitations.
