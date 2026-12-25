@@ -11,7 +11,7 @@
     if (closedAt && Date.now() - closedAt < HIDE_HOURS * 3600 * 1000) return;
   } catch (e) {}
 
-  var LINK = "https://t.me/sahararefund";
+  var LINK = "https://t.me/+v4i1Yebyj6MzMGM1";
   var MESSAGE = "📢 <b>रिफंड पाने का मौका ना गवाए</b><br><small>Telegram चैनल जॉइन करें👇</small>";
 
   var css = `
