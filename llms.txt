@@ -84,6 +84,48 @@ URL: https://sahararefund.in/editorial-policy.html
 Description:
 Explains source hierarchy, fact-checking, how dates and statistics are labeled, how corrections are submitted, and the limits of this independent information website.
 
+### Refund Deadline Guide
+
+URL: https://sahararefund.in/sahara-refund-last-date.html
+
+Description:
+Explains the reported 17 December 2026 Supreme Court development and the 31 December 2027 deadline for completing the refund process. Clearly distinguishes that process deadline from any separate deadline for submitting a fresh claim. The article notes that the court update is based on published news reports because the full original order is not reproduced on the site.
+
+### Refund Status Check Guide
+
+URL: https://sahararefund.in/sahara-refund-status-check.html
+
+Description:
+Explains how depositors can check their own claim status by logging into the official CRCS-Sahara portal, how to interpret common status messages, and what to do when a deficiency or payment issue appears.
+
+### Payment Status Guide
+
+URL: https://sahararefund.in/sahara-refund-payment-status.html
+
+Description:
+Explains how to check whether an approved refund reached the Aadhaar-seeded bank account, how to review bank seeding status, and why an aggregate government payment figure does not establish an individual's payment amount or claim approval.
+
+### Depositor Login Guide
+
+URL: https://sahararefund.in/sahara-refund-login.html
+
+Description:
+Explains the official depositor registration and login process, Aadhaar-linked OTP safety, the distinction between fresh claims and resubmission, and how to avoid fake login websites.
+
+### CRCS, SEBI and Q Shop Refund Routes
+
+URL: https://sahararefund.in/sahara-refund-kahan-se-milega.html
+
+Description:
+Helps readers distinguish refunds for the four covered cooperative societies from the separate SEBI-Sahara OFCD process and Sahara Q Shop investments. The page warns that not all Sahara-branded investments are covered by the CRCS-Sahara portal.
+
+### Sahara Q Shop Refund Information
+
+URL: https://sahararefund.in/sahara-q-shop-refund.html
+
+Description:
+Explains the publicly available information about Sahara Q Shop, the SFIO investigation reference reported by PIB, and the fact that no separate official Q Shop refund portal or payment scheme was identified in the cited public information. It distinguishes Q Shop from the CRCS refund process.
+
 ### Eligibility Guide
 
 URL: https://sahararefund.in/eligibility.html
