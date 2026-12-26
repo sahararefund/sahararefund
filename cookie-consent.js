@@ -46,7 +46,6 @@
   function closePanel() {
     var panel = document.getElementById("sr-cookie-consent");
     if (panel) panel.remove();
-    document.documentElement.classList.remove("sr-cookie-open");
   }
 
   function openPanel() {
@@ -86,7 +85,6 @@
         '</div>' +
       '</div>';
     document.body.appendChild(panel);
-    document.documentElement.classList.add("sr-cookie-open");
 
     var analyticsBox = panel.querySelector("#sr-cookie-analytics");
     var adsBox = panel.querySelector("#sr-cookie-ads");
