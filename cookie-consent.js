@@ -79,10 +79,10 @@
           '<label class="sr-cookie-option"><span><strong>विज्ञापन</strong><small>विज्ञापन दिखाने और उनके मापन से जुड़ी तकनीकों के लिए।</small></span><input id="sr-cookie-ads" type="checkbox"></label>' +
         '</div>' +
         '<div class="sr-cookie-actions">' +
-          '<button type="button" class="sr-cookie-btn sr-cookie-secondary" data-cookie-reject>Reject Optional</button>' +
-          '<button type="button" class="sr-cookie-btn sr-cookie-manage" data-cookie-manage>Customize</button>' +
-          '<button type="button" class="sr-cookie-btn sr-cookie-primary" data-cookie-accept>Accept All</button>' +
-          '<button type="button" class="sr-cookie-btn sr-cookie-primary" data-cookie-save hidden>Save Preferences</button>' +
+          '<button type="button" class="sr-cookie-btn sr-cookie-secondary" data-cookie-reject>केवल ज़रूरी</button>' +
+          '<button type="button" class="sr-cookie-btn sr-cookie-manage" data-cookie-manage>सेटिंग बदलें</button>' +
+          '<button type="button" class="sr-cookie-btn sr-cookie-primary" data-cookie-accept>सभी स्वीकार करें</button>' +
+          '<button type="button" class="sr-cookie-btn sr-cookie-primary" data-cookie-save hidden>पसंद सेव करें</button>' +
         '</div>' +
       '</div>';
     document.body.appendChild(panel);
