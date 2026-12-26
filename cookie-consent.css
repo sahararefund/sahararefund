@@ -23,7 +23,7 @@
 .sr-cookie-option small{font-size:11px;line-height:1.5;color:#737373}
 .sr-cookie-option input{width:18px;height:18px;accent-color:#ea580c;flex:0 0 auto}
 .sr-cookie-btn:focus-visible,.sr-cookie-x:focus-visible,.sr-cookie-copy a:focus-visible{outline:2px solid #ea580c;outline-offset:3px}
-@media(max-width:520px){
+html.sr-cookie-open #tg-float{bottom:calc(190px + env(safe-area-inset-bottom,0px))}\n@media(min-width:521px){html.sr-cookie-open #tg-float{bottom:calc(150px + env(safe-area-inset-bottom,0px))}}\n@media(max-width:520px){
  .sr-cookie-panel{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}
  .sr-cookie-card{padding:13px;border-radius:12px}
  .sr-cookie-copy h2{font-size:14px}
