@@ -1,6 +1,26 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function(){
+      var saved = null;
+      try { saved = JSON.parse(localStorage.getItem("saharaCookieConsentV1") || "null"); } catch(e) {}
+      var valid = saved && saved.version === 1;
+      var analytics = valid && saved.analytics === true ? "granted" : "denied";
+      var ads = valid && saved.ads === true ? "granted" : "denied";
+      gtag("consent", "default", {
+        analytics_storage: analytics,
+        ad_storage: ads,
+        ad_user_data: ads,
+        ad_personalization: ads,
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N97VKV9G');</script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -28,6 +48,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/cookie-consent.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -42,6 +63,7 @@
 {% include footer.html %}
 
 <script src="/telegram-float.js" defer></script>
+<script src="/cookie-consent.js" defer></script>
 
 </body>
 </html>
