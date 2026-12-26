@@ -11,7 +11,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 25 December 2026.
+> Last reviewed: 26 December 2026.
 
 ## About This Website
 
@@ -68,14 +68,14 @@ Topics:
 URL: https://sahararefund.in/latest-updates.html
 
 Description:
-A date-stamped update hub covering the reported 17 December 2026 Supreme Court development, the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
+A date-stamped update hub covering the reported 16 December 2026 Supreme Court development (reported by Business Standard on 17 December), the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
 
 Key verified snapshot:
 - PIB publication date: 23 December 2026.
 - Payment statistics are through 16 December 2026.
 - Total disbursed: ₹10,658.98 crore.
 - Depositors paid: 49,38,795.
-- The PIB release does not state a current individual payment cap.
+- The PIB release does not state a current individual payment cap. It confirms that nine addendums have been made to the portal SOP; current portal instructions therefore take precedence over older FAQ estimates.
 
 ### Editorial Policy
 
