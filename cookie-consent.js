@@ -39,6 +39,7 @@
       savedAt: new Date().toISOString()
     };
     try { localStorage.setItem(KEY, JSON.stringify(record)); } catch (e) {}
+    saved = record;
     applyConsent(record);
     closePanel();
   }
