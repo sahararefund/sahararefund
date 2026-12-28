@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -21,6 +23,7 @@
       });
     })();
   </script>
+  {% unless page.error_page %}
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3523287594603611" crossorigin="anonymous"></script>
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N97VKV9G');</script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -32,17 +35,20 @@
     });
   });
 </script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }}</title>
-<meta name="description" content="{{ page.description }}">
-<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">
+  {% endunless %}
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+{% if page.error_page %}
+<meta name="robots" content="noindex, follow">
+{% else %}
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.url | escape }}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ page.title }}">
-<meta property="og:description" content="{{ page.description }}">
-<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | prepend: site.url | escape }}">
 <meta property="og:locale" content="hi_IN">
+{% endif %}
 <meta name="theme-color" content="#ea580c">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,7 +61,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
+{% unless page.error_page %}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N97VKV9G" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+{% endunless %}
 
 {% include header.html %}
 
