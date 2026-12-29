@@ -1,9 +1,8 @@
-
 # SaharaRefund.in
 
 > SaharaRefund.in is an independent Hindi-language informational website that provides educational, research-based and publicly sourced information about the CRCS-Sahara Refund process in India.
 >
-> Website: https://sahararefund.in/
+> Website: [SaharaRefund.in](https://sahararefund.in/)
 >
 > Language: Hindi (Primary), English (Supporting)
 >
@@ -11,7 +10,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 26 December 2026.
+> Last reviewed: 29 December 2026.
 
 ## About This Website
 
@@ -48,12 +47,7 @@ SaharaRefund.in does not accept refund applications, process claims, collect app
 
 ## Main Website Pages
 
-### Homepage
-
-URL: https://sahararefund.in/
-
-Description:
-The main information hub for Sahara Refund information. Covers the CRCS-Sahara Refund Portal, the December 2026 court and payment updates, eligibility, application process, official links, documents and fraud prevention.
+- [Homepage](https://sahararefund.in/): The main information hub for Sahara Refund information. Covers the CRCS-Sahara Refund Portal, the December 2026 court and payment updates, eligibility, application process, official links, documents and fraud prevention.
 
 Topics:
 - Sahara Refund 2026
@@ -63,12 +57,7 @@ Topics:
 - Latest Sahara Refund Updates
 - Depositor Information
 
-### Latest Refund Updates
-
-URL: https://sahararefund.in/latest-updates.html
-
-Description:
-A date-stamped update hub covering the reported 16 December 2026 Supreme Court development (reported by Business Standard on 17 December), the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
+- [Latest Refund Updates](https://sahararefund.in/latest-updates.html): A date-stamped update hub covering the reported 16 December 2026 Supreme Court development (reported by Business Standard on 17 December), the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
 
 Key verified snapshot:
 - PIB publication date: 23 December 2026.
@@ -77,61 +66,21 @@ Key verified snapshot:
 - Depositors paid: 49,38,795.
 - The PIB release does not state a current individual payment cap. It confirms that nine addendums have been made to the portal SOP; current portal instructions therefore take precedence over older FAQ estimates.
 
-### Editorial Policy
+- [Editorial Policy](https://sahararefund.in/editorial-policy.html): Explains source hierarchy, fact-checking, how dates and statistics are labeled, how corrections are submitted, and the limits of this independent information website.
 
-URL: https://sahararefund.in/editorial-policy.html
+- [Refund Deadline Guide](https://sahararefund.in/sahara-refund-last-date.html): Explains the 16 December 2026 Supreme Court development reported on 17 December and the 31 December 2027 deadline for completing the refund process. Clearly distinguishes that process deadline from any separate deadline for submitting a fresh claim. The article notes that the court update is based on published news reports because the full original order is not reproduced on the site.
 
-Description:
-Explains source hierarchy, fact-checking, how dates and statistics are labeled, how corrections are submitted, and the limits of this independent information website.
+- [Refund Status Check Guide](https://sahararefund.in/sahara-refund-status-check.html): Explains how depositors can check their own claim status by logging into the official CRCS-Sahara portal, how to interpret common status messages, and what to do when a deficiency or payment issue appears.
 
-### Refund Deadline Guide
+- [Payment Status Guide](https://sahararefund.in/sahara-refund-payment-status.html): Explains how to check whether an approved refund reached the Aadhaar-seeded bank account, how to review bank seeding status, and why an aggregate government payment figure does not establish an individual's payment amount or claim approval.
 
-URL: https://sahararefund.in/sahara-refund-last-date.html
+- [Depositor Login Guide](https://sahararefund.in/sahara-refund-login.html): Explains the official depositor registration and login process, Aadhaar-linked OTP safety, the distinction between fresh claims and resubmission, and how to avoid fake login websites.
 
-Description:
-Explains the reported 17 December 2026 Supreme Court development and the 31 December 2027 deadline for completing the refund process. Clearly distinguishes that process deadline from any separate deadline for submitting a fresh claim. The article notes that the court update is based on published news reports because the full original order is not reproduced on the site.
+- [CRCS, SEBI and Q Shop Refund Routes](https://sahararefund.in/sahara-refund-kahan-se-milega.html): Helps readers distinguish refunds for the four covered cooperative societies from the separate SEBI-Sahara OFCD process and Sahara Q Shop investments. The page warns that not all Sahara-branded investments are covered by the CRCS-Sahara portal.
 
-### Refund Status Check Guide
+- [Sahara Q Shop Refund Information](https://sahararefund.in/sahara-q-shop-refund.html): Explains the publicly available information about Sahara Q Shop, the SFIO investigation reference reported by PIB, and the fact that no separate official Q Shop refund portal or payment scheme was identified in the cited public information. It distinguishes Q Shop from the CRCS refund process.
 
-URL: https://sahararefund.in/sahara-refund-status-check.html
-
-Description:
-Explains how depositors can check their own claim status by logging into the official CRCS-Sahara portal, how to interpret common status messages, and what to do when a deficiency or payment issue appears.
-
-### Payment Status Guide
-
-URL: https://sahararefund.in/sahara-refund-payment-status.html
-
-Description:
-Explains how to check whether an approved refund reached the Aadhaar-seeded bank account, how to review bank seeding status, and why an aggregate government payment figure does not establish an individual's payment amount or claim approval.
-
-### Depositor Login Guide
-
-URL: https://sahararefund.in/sahara-refund-login.html
-
-Description:
-Explains the official depositor registration and login process, Aadhaar-linked OTP safety, the distinction between fresh claims and resubmission, and how to avoid fake login websites.
-
-### CRCS, SEBI and Q Shop Refund Routes
-
-URL: https://sahararefund.in/sahara-refund-kahan-se-milega.html
-
-Description:
-Helps readers distinguish refunds for the four covered cooperative societies from the separate SEBI-Sahara OFCD process and Sahara Q Shop investments. The page warns that not all Sahara-branded investments are covered by the CRCS-Sahara portal.
-
-### Sahara Q Shop Refund Information
-
-URL: https://sahararefund.in/sahara-q-shop-refund.html
-
-Description:
-Explains the publicly available information about Sahara Q Shop, the SFIO investigation reference reported by PIB, and the fact that no separate official Q Shop refund portal or payment scheme was identified in the cited public information. It distinguishes Q Shop from the CRCS refund process.
-
-### Eligibility Guide
-
-URL: https://sahararefund.in/eligibility.html
-
-Description:
-Explains who may qualify for a refund under the CRCS-Sahara scheme, the four covered cooperative societies, deposit maturity requirements, relevant deposit dates, Aadhaar-linked mobile requirements and eligibility limitations.
+- [Eligibility Guide](https://sahararefund.in/eligibility.html): Explains who may qualify for a refund under the CRCS-Sahara scheme, the four covered cooperative societies, deposit maturity requirements, relevant deposit dates, Aadhaar-linked mobile requirements and eligibility limitations.
 
 Topics:
 - Sahara Refund Eligibility
@@ -142,12 +91,7 @@ Topics:
 - Depositor Verification
 - Who Is Not Eligible
 
-### Application Process Guide
-
-URL: https://sahararefund.in/application-process.html
-
-Description:
-A step-by-step informational guide explaining how genuine depositors can use the official CRCS-Sahara Refund Portal to register, log in, enter claim details, upload documents and submit applications.
+- [Application Process Guide](https://sahararefund.in/application-process.html): A step-by-step informational guide explaining how genuine depositors can use the official CRCS-Sahara Refund Portal to register, log in, enter claim details, upload documents and submit applications.
 
 Topics:
 - Sahara Refund Online Apply
@@ -158,12 +102,7 @@ Topics:
 - Claim Verification
 - Refund Application Resubmission
 
-### Required Documents Guide
-
-URL: https://sahararefund.in/documents.html
-
-Description:
-Explains the documents and information generally required for Sahara Refund applications, including membership details, deposit account information, Aadhaar-linked mobile number, deposit certificates, receipts, passbooks and other prescribed documents.
+- [Required Documents Guide](https://sahararefund.in/documents.html): Explains the documents and information generally required for Sahara Refund applications, including membership details, deposit account information, Aadhaar-linked mobile number, deposit certificates, receipts, passbooks and other prescribed documents.
 
 Topics:
 - Sahara Refund Documents
@@ -175,12 +114,7 @@ Topics:
 - PAN Requirements
 - Document Upload
 
-### Scam Alert and Fraud Prevention
-
-URL: https://sahararefund.in/scam-alert.html
-
-Description:
-Provides safety guidance to Sahara depositors about fake refund websites, fraudulent agents, payment demands, OTP scams, suspicious links and misleading refund promises.
+- [Scam Alert and Fraud Prevention](https://sahararefund.in/scam-alert.html): Provides safety guidance to Sahara depositors about fake refund websites, fraudulent agents, payment demands, OTP scams, suspicious links and misleading refund promises.
 
 Topics:
 - Sahara Refund Fraud
@@ -191,44 +125,28 @@ Topics:
 - Online Scam Awareness
 - Cybercrime Helpline 1930
 
+- [CRCS and SEBI refunds](https://sahararefund.in/sahara-india-refund.html): How to identify the process that applies to a deposit.
+
+## Website information
+
+- [About SaharaRefund.in](https://sahararefund.in/about.html): Who publishes the independent Hindi guides.
+- [Contact and corrections](https://sahararefund.in/contact.html): How to report an error on the website.
+- [Privacy policy](https://sahararefund.in/privacy-policy.html): Cookies and data choices.
+- [Disclaimer](https://sahararefund.in/disclaimer.html): Limits of the information on this site.
+
 ## Official Government Portals
 
 Always distinguish independent informational resources from official government services.
 
-### CRCS-Sahara Refund Portal
+- [CRCS-Sahara Refund Portal](https://mocrefund.crcs.gov.in/): Official government portal for fresh Sahara cooperative society refund claims and depositor-related services.
 
-URL: https://mocrefund.crcs.gov.in/
+- [CRCS-Sahara Resubmission Portal](https://mocresubmit.crcs.gov.in/): Official portal for correcting deficiencies and resubmitting previously submitted claims when instructed.
 
-Purpose:
-Official government portal for fresh Sahara cooperative society refund claims and depositor-related services.
+- [Ministry of Cooperation](https://cooperation.gov.in/): Official information and announcements from the Government of India's Ministry of Cooperation.
 
-### CRCS-Sahara Resubmission Portal
+- [Press Information Bureau](https://pib.gov.in/): Government press releases, official announcements and publicly available updates concerning the CRCS-Sahara refund process.
 
-URL: https://mocresubmit.crcs.gov.in/
-
-Purpose:
-Official portal for correcting deficiencies and resubmitting previously submitted claims when instructed.
-
-### Ministry of Cooperation
-
-URL: https://cooperation.gov.in/
-
-Purpose:
-Official information and announcements from the Government of India's Ministry of Cooperation.
-
-### Press Information Bureau
-
-URL: https://pib.gov.in/
-
-Purpose:
-Government press releases, official announcements and publicly available updates concerning the CRCS-Sahara refund process.
-
-### National Cyber Crime Reporting Portal
-
-URL: https://cybercrime.gov.in/
-
-Purpose:
-Official platform for reporting cybercrime and online financial fraud.
+- [National Cyber Crime Reporting Portal](https://cybercrime.gov.in/): Official platform for reporting cybercrime and online financial fraud.
 
 Cyber Fraud Helpline: 1930
 
@@ -321,7 +239,7 @@ Information should be reviewed and updated when official government announcement
 
 ## Contact and Corrections
 
-Website: https://sahararefund.in/
+Website: [SaharaRefund.in](https://sahararefund.in/)
 
 For website-related questions, corrections and editorial feedback, use the contact information published on the website.
 
