@@ -1,6 +1,6 @@
 /* SaharaRefund.in cookie consent — compact left-bottom panel */
 .sr-cookie-panel{position:fixed;z-index:100001;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(420px,calc(100vw - 32px));display:block;pointer-events:none;font-family:Poppins,"Noto Sans Devanagari",system-ui,sans-serif}
-.sr-cookie-card{width:100%;pointer-events:auto;background:#fff;color:#262626;border:1px solid #e5e5e5;border-top:3px solid #ea580c;border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.18);padding:15px 16px}
+.sr-cookie-card{width:100%;max-height:calc(100vh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;pointer-events:auto;background:#fff;color:#262626;border:1px solid #e5e5e5;border-top:3px solid #ea580c;border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.18);padding:15px 16px}
 .sr-cookie-top{display:flex;align-items:flex-start;gap:10px}
 .sr-cookie-icon{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;border-radius:10px;background:#fff7ed;font-size:20px}
 .sr-cookie-copy{min-width:0;flex:1}
