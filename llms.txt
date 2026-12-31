@@ -10,7 +10,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 29 December 2026.
+> Last reviewed: 31 December 2026.
 
 ## About This Website
 
@@ -57,18 +57,19 @@ Topics:
 - Latest Sahara Refund Updates
 - Depositor Information
 
-- [Latest Refund Updates](https://sahararefund.in/latest-updates.html): A date-stamped update hub covering the reported 16 December 2026 Supreme Court development (reported by Business Standard on 17 December), the reported 31 December 2027 refund-process timeline, and PIB payment statistics published on 23 December 2026. It distinguishes the date of an event, the publication date of a report, and the reporting cut-off for statistics.
+- [Latest Refund Updates](https://sahararefund.in/latest-updates.html) covers the Ministry of Cooperation’s written reply of 30 December 2026 and the Supreme Court order of 16 December 2026.
+- [Identifying the cooperative on a receipt](https://sahararefund.in/sahara-refund-scheme-name.html) explains how the name of a deposit differs from the name of the issuing cooperative. The four-society scope still applies.
 
 Key verified snapshot:
-- PIB publication date: 23 December 2026.
+- [Ministry of Cooperation, 30 December 2026](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357164&lang=2&reg=3) gives the same cumulative figures as the reply on 23 December.
 - Payment statistics are through 16 December 2026.
 - Total disbursed: ₹10,658.98 crore.
 - Depositors paid: 49,38,795.
-- The PIB release does not state a current individual payment cap. It confirms that nine addendums have been made to the portal SOP; current portal instructions therefore take precedence over older FAQ estimates.
+- The 30 December reply reports nine addenda to the operating procedure. It gives no individual payment amount or claim-specific schedule.
 
 - [Editorial Policy](https://sahararefund.in/editorial-policy.html): Explains source hierarchy, fact-checking, how dates and statistics are labeled, how corrections are submitted, and the limits of this independent information website.
 
-- [Refund Deadline Guide](https://sahararefund.in/sahara-refund-last-date.html): Explains the 16 December 2026 Supreme Court development reported on 17 December and the 31 December 2027 deadline for completing the refund process. Clearly distinguishes that process deadline from any separate deadline for submitting a fresh claim. The article notes that the court update is based on published news reports because the full original order is not reproduced on the site.
+- [Refund Deadline Guide](https://sahararefund.in/sahara-refund-last-date.html) links to the [Supreme Court order dated 16 December 2026](https://www.sci.gov.in/sci-get-pdf/?diary_no=24892022&order_date=2026-12-16&type=o&from=latest_judgements_order). Paragraph 7 directs the transfer of an additional ₹5,000 crore to the Central Registrar and extends the disbursement period to 31 December 2027. The order specifies no last date for filing new claims.
 
 - [Refund Status Check Guide](https://sahararefund.in/sahara-refund-status-check.html): Explains how depositors can check their own claim status by logging into the official CRCS-Sahara portal, how to interpret common status messages, and what to do when a deficiency or payment issue appears.
 
