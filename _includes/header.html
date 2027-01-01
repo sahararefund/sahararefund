@@ -1,7 +1,7 @@
 <div class="bg-neutral-950 text-white" role="note">
   <div class="container-x py-2 text-center text-[13px] leading-snug sm:text-sm">
     <strong>सूचना:</strong> यह सरकारी वेबसाइट नहीं है, एक स्वतंत्र सूचना वेबसाइट है। आधिकारिक पोर्टल:
-    <a class="font-semibold text-orange-400 underline" href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer">mocrefund.crcs.gov.in ↗</a>
+    <a class="font-semibold text-orange-400 underline" href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer">mocrefund.crcs.gov.in <svg class="inline-block shrink-0" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
   </div>
 </div>
 
@@ -16,7 +16,7 @@
     </a>
 
     <div class="flex shrink-0 items-center gap-2">
-      <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange hidden !px-4 !py-2 sm:inline-flex">आधिकारिक पोर्टल ↗</a>
+      <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange hidden !px-4 !py-2 sm:inline-flex">आधिकारिक पोर्टल <svg class="inline-block shrink-0" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
       <button id="menu-btn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-300 text-neutral-700 hover:bg-neutral-100 xl:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="मेनू खोलें">
         <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -47,6 +47,7 @@
       <a href="/eligibility.html" class="mnav-link{% if page.url == '/eligibility.html' %} is-active{% endif %}">Eligibility</a>
       <a href="/sahara-refund-scheme-name.html" class="mnav-link{% if page.url == '/sahara-refund-scheme-name.html' %} is-active{% endif %}">Society Name</a>
       <a href="/sahara-refund-status-check.html" class="mnav-link{% if page.url == '/sahara-refund-status-check.html' %} is-active{% endif %}">Check Status</a>
+      <a href="/sahara-refund-resubmission.html" class="mnav-link{% if page.url == '/sahara-refund-resubmission.html' %} is-active{% endif %}">Resubmission</a>
       <a href="/application-process.html" class="mnav-link{% if page.url == '/application-process.html' %} is-active{% endif %}">Application Process</a>
       <a href="/documents.html" class="mnav-link{% if page.url == '/documents.html' %} is-active{% endif %}">Documents</a>
       <a href="/sahara-refund-last-date.html" class="mnav-link{% if page.url == '/sahara-refund-last-date.html' %} is-active{% endif %}">Last Date</a>
@@ -56,7 +57,7 @@
       <a href="/contact.html" class="mnav-link{% if page.url == '/contact.html' %} is-active{% endif %}">Contact Us</a>
       <a href="/privacy-policy.html" class="mnav-link{% if page.url == '/privacy-policy.html' %} is-active{% endif %}">Privacy Policy</a>
       <a href="/disclaimer.html" class="mnav-link{% if page.url == '/disclaimer.html' %} is-active{% endif %}">Disclaimer</a>
-      <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange mt-2">आधिकारिक पोर्टल खोलें ↗</a>
+      <a href="https://mocrefund.crcs.gov.in" target="_blank" rel="noopener noreferrer" class="btn-orange mt-2">आधिकारिक पोर्टल खोलें <svg class="inline-block shrink-0" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
     </nav>
   </div>
 </header>
@@ -67,6 +68,7 @@
     b.addEventListener('click', function () {
       var open = b.getAttribute('aria-expanded') === 'true';
       b.setAttribute('aria-expanded', String(!open));
+      b.setAttribute('aria-label', open ? 'मेनू खोलें' : 'मेनू बंद करें');
       m.hidden = open;
     });
   })();

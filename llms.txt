@@ -10,7 +10,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 31 December 2026.
+> Last reviewed: 1 January 2027.
 
 ## About This Website
 
@@ -72,6 +72,8 @@ Key verified snapshot:
 - [Refund Deadline Guide](https://sahararefund.in/sahara-refund-last-date.html) links to the [Supreme Court order dated 16 December 2026](https://www.sci.gov.in/sci-get-pdf/?diary_no=24892022&order_date=2026-12-16&type=o&from=latest_judgements_order). Paragraph 7 directs the transfer of an additional ₹5,000 crore to the Central Registrar and extends the disbursement period to 31 December 2027. The order specifies no last date for filing new claims.
 
 - [Refund Status Check Guide](https://sahararefund.in/sahara-refund-status-check.html): Explains how depositors can check their own claim status by logging into the official CRCS-Sahara portal, how to interpret common status messages, and what to do when a deficiency or payment issue appears.
+
+- [Resubmission Guide](https://sahararefund.in/sahara-refund-resubmission.html): How to read a deficiency notice, match the right deposit, locate the CRN, and check the final resubmission receipt. The examples are from a 2024 user manual. Follow current instructions in the official portal for each claim.
 
 - [Payment Status Guide](https://sahararefund.in/sahara-refund-payment-status.html): Explains how to check whether an approved refund reached the Aadhaar-seeded bank account, how to review bank seeding status, and why an aggregate government payment figure does not establish an individual's payment amount or claim approval.
 
