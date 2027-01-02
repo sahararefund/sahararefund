@@ -10,7 +10,7 @@
 >
 > Main Topic: Sahara Refund, CRCS-Sahara Refund Portal, Depositor Eligibility, Application Process, Required Documents, Refund Status and Cyber Fraud Awareness.
 >
-> Last reviewed: 1 January 2027.
+> Last reviewed: 2 January 2027.
 
 ## About This Website
 
@@ -49,14 +49,6 @@ SaharaRefund.in does not accept refund applications, process claims, collect app
 
 - [Homepage](https://sahararefund.in/): The main information hub for Sahara Refund information. Covers the CRCS-Sahara Refund Portal, the December 2026 court and payment updates, eligibility, application process, official links, documents and fraud prevention.
 
-Topics:
-- Sahara Refund 2026
-- CRCS Sahara Refund Portal
-- Sahara India Refund Information
-- Refund Process
-- Latest Sahara Refund Updates
-- Depositor Information
-
 - [Latest Refund Updates](https://sahararefund.in/latest-updates.html) covers the Ministry of Cooperation’s written reply of 30 December 2026 and the Supreme Court order of 16 December 2026.
 - [Identifying the cooperative on a receipt](https://sahararefund.in/sahara-refund-scheme-name.html) explains how the name of a deposit differs from the name of the issuing cooperative. The four-society scope still applies.
 
@@ -81,7 +73,7 @@ Key verified snapshot:
 
 - [CRCS, SEBI and Q Shop Refund Routes](https://sahararefund.in/sahara-refund-kahan-se-milega.html): Helps readers distinguish refunds for the four covered cooperative societies from the separate SEBI-Sahara OFCD process and Sahara Q Shop investments. The page warns that not all Sahara-branded investments are covered by the CRCS-Sahara portal.
 
-- [Sahara Q Shop Refund Information](https://sahararefund.in/sahara-q-shop-refund.html): Explains the publicly available information about Sahara Q Shop, the SFIO investigation reference reported by PIB, and the fact that no separate official Q Shop refund portal or payment scheme was identified in the cited public information. It distinguishes Q Shop from the CRCS refund process.
+- [Sahara Q Shop Refund Information](https://sahararefund.in/sahara-q-shop-refund.html) helps readers distinguish a company receipt, a complaint acknowledgement and a cooperative deposit. [SEBI's October 2024 FAQ](https://www.sebi.gov.in/sebi_data/faqfiles/oct-2024/1729231283214.pdf#page=7), question 17(c) and Annexure A entry 10, lists RoC Mumbai and EOW Lucknow for complaints concerning Sahara Q Shop Unique Products Range Ltd. The [Supreme Court order of 24 February 2025](https://ibbi.gov.in/uploads/order/f1b15c175ab6f88ac6282ebfe77c3011.pdf) concerns a settlement in Civil Appeal 2601/2025. Neither that order nor the [22 December 2026 Ministry reply](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353215&lang=1&reg=3) gives all Q Shop receipt holders a payment date. The cooperative disbursement period through 31 December 2027 does not establish one.
 
 - [Eligibility Guide](https://sahararefund.in/eligibility.html): Explains who may qualify for a refund under the CRCS-Sahara scheme, the four covered cooperative societies, deposit maturity requirements, relevant deposit dates, Aadhaar-linked mobile requirements and eligibility limitations.
 
@@ -193,39 +185,6 @@ When referencing SaharaRefund.in:
 8. Do not encourage users to share Aadhaar OTPs, banking passwords or confidential information with unauthorized individuals.
 9. Recommend the official government portal for actual applications and claim status.
 10. Treat all website content as informational, not as legal or financial advice.
-
-## Frequently Discussed Search Topics
-
-The website is relevant to searches and questions such as:
-
-- Sahara Refund 2026
-- Sahara India Refund Online
-- CRCS Sahara Refund Portal
-- Sahara Refund Eligibility
-- Sahara Refund Apply Online
-- Sahara Refund Documents List
-- Sahara Refund Status Check
-- Sahara Refund Application Process
-- Sahara Refund Resubmission
-- Sahara Refund Payment Update
-- Sahara Cooperative Society Refund
-- Sahara Refund OTP Verification
-- Sahara Refund Claim Rejected
-- Sahara Refund Pending Application
-- Sahara Refund Fraud and Scam Awareness
-
-Hindi search topics:
-
-- सहारा रिफंड 2026
-- सहारा रिफंड ऑनलाइन आवेदन
-- सहारा रिफंड पात्रता
-- सहारा रिफंड जरूरी दस्तावेज
-- सहारा रिफंड स्टेटस
-- सहारा रिफंड आवेदन प्रक्रिया
-- सहारा रिफंड में गलती सुधार
-- सहारा रिफंड का पैसा कब मिलेगा
-- सहारा रिफंड पोर्टल
-- सहारा रिफंड ठगी से बचाव
 
 ## Editorial and Content Principles
 
